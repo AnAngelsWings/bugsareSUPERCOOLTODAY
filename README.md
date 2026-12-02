@@ -9,7 +9,7 @@
 
 GUYS THIS THING IS BOUND TO CHANGE
 
-‎  ‎ ‎  Hello! my name is Tally. or Dan. or like whatever the hell i prefer the name tally a bit more
+‎  ‎ ‎  Hello! my name is Tally. or Dan. or like whatever the hell i prefer the name tally more
 
 
 i'm tryna make this fancy i'm working on that goddamnit uhㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
