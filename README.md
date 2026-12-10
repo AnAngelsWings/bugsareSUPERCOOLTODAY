@@ -9,18 +9,18 @@
 
 GUYS THIS THING IS BOUND TO CHANGE
 
-‎  ‎ ‎  Hello! my name is Tally. or Dan. or like whatever the hell i prefer the name tally more
+‎  ‎ ‎  Hello! my name is Tally. or Dan. or like whatever the hell i prefer the name tally more than anything
 
 
 i'm tryna make this fancy i'm working on that goddamnit uhㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-‎youve probly seen me in that one roblox avatar skin......
+‎youve probly seen me in that one roblox avatar skin...... ???
 
 
-i use He/It pronouns and i am very good at being insulted at. 
+i use He/It pronouns and i am very good at being SWAG. 
  
 #
 stuff i like>>> `I like roblox stuff,
-(i'm not playing it as much anymore), myths, All Tomorrows, webseries stuff, ARGS, moral orel, parappa the rapper, the moon i rot behind (roblox game. idkkkk about the fandom i dont really engage in fandom stuff alot) eddsworld and a webcomic called Poorly Planned Comics. (search it up  it's actually the name of that thing.) stuff I want to get into is Time Fcuk and Homestuck which i forget about so much (haha that rhymes haha), nd Madness Combat.` and have a jolly ol goodday. I am homeschooled
+(i'm not playing it as much anymore at all), myths, All Tomorrows, webseries stuff, ARGS, moral orel, parappa the rapper, the moon i rot behind (roblox game. idkkkk about the fandom i dont engage in fandom stuff i think) eddsworld and a webcomic called Poorly Planned Comics. (search it up  it's actually the name of that thing.) stuff I want to get into is Time Fcuk and Homestuck which i forget about so much (haha that rhymes haha), nd Madness Combat.` and have a jolly ol goodday. I am homeschooled
 
 some basic dni
 
